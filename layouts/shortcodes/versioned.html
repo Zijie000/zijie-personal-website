@@ -1,0 +1,9 @@
+{{- /*
+  Outputs a static file's URL with a content-hash version, e.g.
+  {{< versioned "/pdf/Zijie-CV.pdf" >}} -> /pdf/Zijie-CV.pdf?v=1a2b3c4d
+  When the file changes, the URL changes, so browser and CDN caches
+  of the old file are never reused.
+*/ -}}
+{{- $path := .Get 0 -}}
+{{- $hash := os.ReadFile (printf "static%s" $path) | md5 -}}
+{{- printf "%s?v=%s" $path (substr $hash 0 8) -}}
