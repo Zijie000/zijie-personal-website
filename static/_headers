@@ -1,6 +1,6 @@
 /*
   X-Content-Type-Options: nosniff
-  X-Frame-Options: DENY
+  X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
@@ -11,5 +11,5 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /pdf/*
-  Cache-Control: public, max-age=31536000
+  Cache-Control: public, max-age=0, must-revalidate
 
