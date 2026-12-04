@@ -2,12 +2,11 @@
 title: "CV"
 ---
 
-
-<iframe src="https://drive.google.com/file/d/1Mgf9jvzps5up8NMtzShIjhcysjQn0mPX/view?usp=sharing" width="100%" height="800px" style="border: none;">
-  <p>Your browser does not support PDFs. <a href="https://drive.google.com/file/d/1Mgf9jvzps5up8NMtzShIjhcysjQn0mPX/view?usp=sharing" target="_blank">View CV in Google Drive</a>.</p>
-</iframe>
+<object data="/pdf/Zijie-CV.pdf#view=FitH" type="application/pdf" width="100%" style="height: 85vh; min-height: 600px; border: none;">
+  <p>Your browser cannot display the PDF here. <a href="/pdf/Zijie-CV.pdf" target="_blank">Open CV (PDF)</a>.</p>
+</object>
 
 <p style="text-align: center; margin-top: 20px;">
-  <a href="https://drive.google.com/file/d/1Mgf9jvzps5up8NMtzShIjhcysjQn0mPX/view?usp=sharing" target="_blank">View CV in Google Drive</a> · 
-  <a href="/pdf/cv.pdf" download>Download PDF</a>
+  <a href="/pdf/Zijie-CV.pdf" target="_blank">Open in new tab</a> ·
+  <a href="/pdf/Zijie-CV.pdf" download>Download PDF</a>
 </p>

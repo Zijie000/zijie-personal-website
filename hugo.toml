@@ -20,7 +20,7 @@ pagerSize = 5
 [params.profileMode]
   enabled = true
   title = "Zijie Zhou"
-  subtitle = "Research Areas: Type Theory, Category Theory, Functional Programming Language"
+  subtitle = "Research Interests: Type Theory, Effect System, Verification, Functional Programming Language, Category Theory"
   imageUrl = "/images/webprofile-20251001.jpg"
   imageTitle = "profile"
   imageWidth = 160
@@ -46,12 +46,6 @@ pagerSize = 5
     name = "CV"
     url = "/cv/"
     weight = 2
-
-  [[menu.main]]
-    identifier = "research"
-    name = "Research"
-    url = "/research/"
-    weight = 3
 
   [[menu.main]]
     identifier = "publications"

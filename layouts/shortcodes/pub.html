@@ -1,7 +1,7 @@
 <div class="pub-item">
   <div class="pub-title"><strong>{{ .Get "title" }}</strong></div>
   <div class="pub-authors">{{ .Get "authors" }}</div>
-  <div class="pub-venue">{{ .Get "venue" }} ({{ .Get "year" }})</div>
+  <div class="pub-venue"><em>{{ .Get "venue" }}</em>{{ with .Get "year" }} ({{ . }}){{ end }}</div>
   <div class="pub-links">
     {{ with .Get "pdf" }}<a href="{{ . }}">PDF</a>{{ end }}
     {{ with .Get "doi" }} · <a href="https://doi.org/{{ . }}">DOI</a>{{ end }}
